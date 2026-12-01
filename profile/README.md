@@ -33,8 +33,8 @@ No runtime dependency, no lock-in: every component is plain Rust in your `src/`.
 
 ## What's inside
 
-| | |
-| --- | --- |
+| | What you get |
+| :-- | :-- |
 | **[66 components](https://ui.hyuskui.com/docs/components)** | Button, Dialog, Form, Data Table, Sidebar, Calendar, Chart and more, with one `theme.rs` for light and dark. |
 | **[AI Elements](https://ui.hyuskui.com/docs/ai-elements)** | 21 patterns for agent apps: Chat, Prompt Input, Reasoning, Tool, Plan, Terminal, Test Results. |
 | **[Crypto Elements](https://ui.hyuskui.com/docs/crypto-elements)** | 17 patterns for wallets and dApps on EVM, Solana and Bitcoin: swaps, approvals, signing, gas and transaction status. |
